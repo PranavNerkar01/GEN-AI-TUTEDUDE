@@ -5,20 +5,52 @@
 
 **Goal:** Build a Python, data and GenAI foundation that feeds into the FDE roadmap.
 
-## Course outline
-- [ ] Python deep dive
-- [ ] Object-oriented programming
-- [ ] Streamlit
-- [ ] NumPy
-- [ ] Pandas
-- [ ] Matplotlib
-- [ ] Seaborn
-- [ ] Machine learning
-- [ ] Deep learning
-- [ ] Natural language processing
-- [ ] RAG and AI-powered applications
-- [ ] AI agents with Transformers and LangChain
-- [ ] Final GenAI project (build and deploy)
+## Course modules
+Each module from 04 to 42 has its own folder with a `notes.md` file.
+
+| Module | Folder | Lessons |
+|---|---|---|
+| 04 Deep Dive In Python (optional) | `Module-04-Deep-Dive-In-Python` | 28 |
+| 05 Object Oriented Programming | `Module-05-Object-Oriented-Programming` | 8 |
+| 06 Streamlit in Python | `Module-06-Streamlit-in-Python` | 1 |
+| 07 Numpy | `Module-07-Numpy` | 4 |
+| 08 Pandas | `Module-08-Pandas` | 9 |
+| 09 Matplotlib | `Module-09-Matplotlib` | 8 |
+| 10 Seaborn | `Module-10-Seaborn` | 7 |
+| 11 Why Data Science Knowledge For Being An AI Engineer | `Module-11-Why-Data-Science-For-AI-Engineer` | 1 |
+| 12 Machine Learning | `Module-12-Machine-Learning` | 40 |
+| 13 Natural Language Processing | `Module-13-Natural-Language-Processing` | 20 |
+| 14 Deep Learning | `Module-14-Deep-Learning` | 4 |
+| 15 Fundamentals for Training Deep Learning Model | `Module-15-Training-Deep-Learning-Models` | 10 |
+| 16 Improving Performance of Model | `Module-16-Improving-Model-Performance` | 11 |
+| 17 ANN Project Implementation | `Module-17-ANN-Project-Implementation` | 13 |
+| 18 Pretraining and Transfer Learning in Gen AI Models | `Module-18-Pretraining-and-Transfer-Learning` | 4 |
+| 19 Simple RNN Indepth Intuition | `Module-19-Simple-RNN-Intuition` | 10 |
+| 20 Deep Learning Project with Simple RNN | `Module-20-Simple-RNN-Project` | 8 |
+| 21 LSTM and GRU Indepth Intuition | `Module-21-LSTM-and-GRU` | 5 |
+| 22 LSTM Next Word Prediction Project | `Module-22-LSTM-Next-Word-Prediction` | 6 |
+| 23 BIDirectional RNN Indepth Intuition | `Module-23-Bidirectional-RNN` | 2 |
+| 24 Transformers and ChatGPT Evolution | `Module-24-Transformers-and-ChatGPT-Evolution` | 14 |
+| 25 Introduction To Gen AI and LLM Models | `Module-25-GenAI-and-LLM-Models` | 6 |
+| 26 Introduction To Langchain For Generative AI | `Module-26-Introduction-to-LangChain` | 2 |
+| 27 Getting Started with Langchain and OpenAI | `Module-27-LangChain-and-OpenAI` | 2 |
+| 28 Important Components and Modules in Langchain | `Module-28-LangChain-Components` | 21 |
+| 29 Getting Started with OpenAI and OLLAMA and Creating RAG | `Module-29-OpenAI-Ollama-and-RAG` | 7 |
+| 30 Building Basic LLM Application using LCEL | `Module-30-LLM-Apps-with-LCEL` | 12 |
+| 31 Building Chatbots with Conversation History | `Module-31-Chatbots-with-Conversation-History` | 4 |
+| 32 Conversational Q & A ChatBot with Message History | `Module-32-Conversational-QA-Chatbot` | 1 |
+| 33 End to End Q and A ChatBot Gen AI App | `Module-33-End-to-End-QA-Chatbot-App` | 3 |
+| 34 RAG Document Q&A with GROQ API and LLAMA3 | `Module-34-RAG-with-Groq-and-Llama3` | 2 |
+| 35 Conversational PDF ChatBot with Message History | `Module-35-Conversational-PDF-Chatbot` | 2 |
+| 36 AI Agents and Search Engine with Langchain Tools | `Module-36-AI-Agents-and-LangChain-Tools` | 7 |
+| 37 Chat with SQL DB with Langchain SQL Toolkit | `Module-37-Chat-with-SQL-Database` | 4 |
+| 38 Text Summarization with Langchain | `Module-38-Text-Summarization-with-LangChain` | 3 |
+| 39 Text To Math Problem Solver | `Module-39-Text-to-Math-Problem-Solver` | 2 |
+| 40 Huggingface and Langchain Integration | `Module-40-HuggingFace-and-LangChain` | 2 |
+| 41 PDF Query RAG with Langchain and AstraDB | `Module-41-PDF-RAG-with-AstraDB` | 2 |
+| 42 Working with CodeLlama with Ollama | `Module-42-CodeLlama-with-Ollama` | 2 |
+
+Module 43 is **Deployment of Gen AI Apps** (Streamlit Cloud and Hugging Face Spaces). It is not in this folder set yet.
 
 ## How it maps to the FDE roadmap
 | Course content | Roadmap phase | Still to learn from the roadmap |
