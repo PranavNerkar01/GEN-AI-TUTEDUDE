@@ -6,7 +6,7 @@
 **Goal:** Build a Python, data and GenAI foundation that feeds into the FDE roadmap.
 
 ## Course modules
-Each module from 04 to 42 has its own folder with a `notes.md` file.
+Each module from 04 to 43 has its own folder. Lecture notes live in `Module_XX_Notes.md`. The `notes.md` file in each folder is a personal checklist for takeaways, doubts, and practice.
 
 | Module | Folder | Lessons |
 |---|---|---|
@@ -49,8 +49,7 @@ Each module from 04 to 42 has its own folder with a `notes.md` file.
 | 40 Huggingface and Langchain Integration | `Module-40-HuggingFace-and-LangChain` | 2 |
 | 41 PDF Query RAG with Langchain and AstraDB | `Module-41-PDF-RAG-with-AstraDB` | 2 |
 | 42 Working with CodeLlama with Ollama | `Module-42-CodeLlama-with-Ollama` | 2 |
-
-Module 43 is **Deployment of Gen AI Apps** (Streamlit Cloud and Hugging Face Spaces). It is not in this folder set yet.
+| 43 Deployment of Gen AI Apps | `Module-43-Deployment-of-GenAI-Apps` | 2 |
 
 ## How it maps to the FDE roadmap
 | Course content | Roadmap phase | Still to learn from the roadmap |
